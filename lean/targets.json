@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-234557-406F-BinomialDivisibilityMinimumHasPositiveExponentialRate",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "2af952b4d81426846189081ce02446efa09ed4b4ba80e619d3cac7fcf6351f03",
+      "source": {
+        "revision": "5c82751d5b13d0fa4b2c676cabad99deb9078dc4",
+        "path": "README.md",
+        "sha256": "0c5edd3bcf0ed02259e062f067e36043e944d0b1e001def4def2621fa89c7e9a",
+        "authors": [
+          "Stijn Cambie"
+        ],
+        "locator": "Opening paragraph, first proposed exponential behavior, with a fixed base and a relative error tending to zero in the exponent.",
+        "prior_credit": "Erdős and Selfridge introduced the minimum. Cambie proposed this exponential behavior as a possibility. The displayed subexponential estimate bounds the logarithm divided by the index above by a quantity tending to zero. The minimum is at least twice the index, so this refutes a positive exponential rate. 埃尔德什和塞尔弗里奇提出此最小值问题。坎比提出这一可能的指数增长情形。该定理给出次指数上界，使最小值的对数除以指标的商有一个趋于零的上界。最小值至少为指标的两倍，因此正指数增长率不成立。"
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist a real $c>1$ such that $n_k=c^{(1+o(1))k}$ as $k\\to\\infty$? Equivalently, does $\\log(n_k)/k$ tend to a strictly positive finite real number?",
+          "title": "A positive exponential growth rate for the binomial divisibility minimum",
+          "value": "This asks whether a single strictly positive constant governs the logarithmic growth of the original minimum."
+        },
+        "zh": {
+          "statement": "是否存在实数 $c>1$，使得当 $k\\to\\infty$ 时，$n_k=c^{(1+o(1))k}$？等价地，$\\log(n_k)/k$ 是否收敛到一个有限的正实数？",
+          "title": "二项式整除最小值是否有正指数增长率",
+          "value": "考察原题所求最小值的对数增长是否由同一个严格为正的常数决定。"
+        }
+      }
+    }
+  }
 }
